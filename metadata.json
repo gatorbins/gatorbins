@@ -1,0 +1,6 @@
+{
+  "name": "Gator Bins — Florida Dumpster Rental Directory Guide",
+  "description": "Independent brand overview and planning guide for Gator Bins, the Florida directory connecting homeowners, contractors, and businesses with local dumpster rental providers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

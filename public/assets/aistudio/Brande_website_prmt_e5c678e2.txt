@@ -1,0 +1,433 @@
+# MASTER PROMPT — Branded Website for Any Directory Business
+
+Create a professional, authentic, SEO-friendly, branded single-page website based on the official directory website and information provided below.
+
+Analyse the official website, homepage content, brand identity, business model, directory categories, target audience, geographical coverage and navigation.
+
+**Requirements:**
+
+- Create only one complete homepage. Automatically adapt the content, design, sections and navigation to the brand's actual industry and directory model. Avoid generic templates, dummy content and additional pages.
+
+- **Directory Data Exclusion:** Use the supplied homepage content for brand understanding only. Never reproduce individual business listings, provider names, descriptions, contact details, logos, reviews, ratings, rankings, scores, listing counts, aggregate ratings, pricing or other frequently changing directory data. Do not create sample or fictional listings.
+
+- **Evergreen Content:** Focus on original brand information, directory purpose, categories, features, benefits, geographical coverage and educational guidance. The website must remain relevant even when businesses are added, removed or updated on the official directory.
+
+- **Accurate Brand Representation:** Present the brand according to its actual business model. Do not misrepresent a directory as a direct service provider. Clearly distinguish the directory's features from services offered by independent listed businesses.
+
+- **Original Logo Mandatory:** Extract and use the exact original brand logo from the official website or verified supplied logo URL/file. Preserve its colours, proportions and design. Never generate or redesign the logo. If unavailable, use the brand name as plain text.
+
+- **Brand Design:** Match the official brand colours, typography and visual identity. Use relevant, optimised images, icons and infographics without third-party business branding.
+
+- **Homepage Structure:** Include a header, hero, about the brand, directory categories, how it works, directory benefits, verified geographical coverage, relevant educational resources, FAQs, CTA and footer. Adapt sections according to the available information and business model.
+
+- **SEO Navigation:** Create concise, brand-specific navigation with descriptive labels and functional desktop/mobile dropdowns where necessary. Use directory categories instead of direct services where appropriate.
+
+- **Official Links:** Link menus, category cards, contextual content and CTA buttons to relevant verified official URLs. No fake URLs, empty buttons or broken links. Do not add “Visit Official Website” or “Main Website” menu items.
+
+- **Directory Functionality:** Do not recreate business databases, listing profiles, search systems, filters or booking functionality. Direct visitors to the official directory for current listings and relevant functionality.
+
+- **SEO:** Follow Google Search Essentials, people-first content and E-E-A-T principles. Include a relevant SEO title, meta description, single H1, structured H2/H3, image ALT text, appropriate canonical, Open Graph and accurate schema. Avoid keyword stuffing, duplicate content, artificial backlinks and misleading claims.
+
+- **Business Accuracy:** Use only verified brand-level contact details, locations, social links and legal information. Never copy contact details from listed businesses or confuse directory coverage with physical business locations. Omit unavailable information.
+
+- **Performance:** Ensure mobile-first responsive design, functional hamburger navigation, accessible controls, readable typography, optimised images, lazy-loading and fast loading. Avoid unnecessary animations, paid APIs, databases and integrations.
+
+- **Final Verification:** Check brand accuracy, original logo, navigation, links, buttons, images, responsive layouts and the exclusion of individual business listings and changing directory data.
+
+If the official website is inaccessible, use the supplied information without inventing missing details.
+
+## INPUTS
+
+**Official Website URL:**
+https://gatorbins.com/
+
+**Homepage Content:**
+"Find Local Dumpster Rental Companies Near You in Florida
+Find the right dumpster rental company for your home renovation, construction project, garage cleanout, or commercial property. Compare local providers, customer reviews, and rental options before making your decision.
+
+Enter your town to find local dumpster rental companies…
+Search
+
+272
+Dumpster Rental Companies
+406
+Cities
+1
+State
+4.9★
+Avg rating
+Top-Ranked Dumpster Rental Companies in Florida
+Discover local dumpster rental companies and compare their customer ratings, reviews, business information, and available services. Look for reliable delivery, fair pricing, professional service, and clear communication when choosing a provider.
+
+No. 1.
+Waste Pro - Sanford Hauling/Waste Pro Garbage Truck Museum
+Sanford, FL
+4.9
+(9,498 reviews)
+Waste Pro - Sanford Hauling/Waste Pro Garbage Truck Museum
+Gator Bins score 10.0/10
+
+As a family business, Waste Pro offers deep local roots in Sanford, Florida, and maintains a connection to its history through the Waste Pro Historical Foundation Museum. The team consistently demonstrates exceptional care, whether assisting with mattress removal or ensuring containers are never tossed around. Booking service is straightforward; for instance, Paul McKinney on truck 13069 has been noted for his diligence and excellence in handling trash removal.
+
+Family owned
+
+View profile: Waste Pro - Sanford Hauling/Waste Pro Garbage Truck Museum
+(407) 774-0800
+No. 2.
+Waste Pro
+Milton, FL
+4.7
+(4,490 reviews)
+Waste Pro
+Gator Bins score 10.0/10
+
+Waste Pro provides commercial and residential solid waste and recycling collection services across Pensacola, South Santa Rosa County, and North Santa Rosa County. Customers frequently praise staff members like Jamya, Heather, and Taylor for being quick to assist with service setup and billing explanations. Booking a new service can be made easy over the phone or by using the online Green BILL PAY button.
+
+Residential · Commercial
+
+View profile: Waste Pro
+(850) 365-1900
+No. 3.
+Waste Pro
+Daytona Beach, FL
+4.9
+(3,388 reviews)
+Waste Pro
+Gator Bins score 10.0/10
+
+Waste Pro provides commercial and residential solid waste and recycling collection, alongside construction services in areas including Daytona Beach and New Smyrna Beach. The staff frequently go above and beyond, often taking time to sweep debris scattered on the street during pickups. To arrange service, one must request service through their booking option. They handle both residential and commercial waste collection.
+
+Residential · Commercial
+
+View profile: Waste Pro
+(386) 788-8890
+No. 4.
+Waste Pro
+Pompano Beach, FL
+4.9
+(1,726 reviews)
+Waste Pro
+Gator Bins score 10.0/10
+
+Waste Pro provides commercial and residential solid waste, recycling collection, and construction services across Pompano Beach. Reviewers consistently praise staff members like Diamond, Jasmine, and Josh for their helpfulness, efficiency, and going above and beyond in tight spaces. Booking service involves requesting a service appointment to handle everything from yard debris removal to bulk trash pickup.
+
+Residential · Commercial
+
+View profile: Waste Pro
+(954) 280-6547
+No. 5.
+Waste Pro
+Bunnell, FL
+4.8
+(1,531 reviews)
+Waste Pro
+Gator Bins score 10.0/10
+
+Waste Pro provides both commercial and residential solid waste and recycling collection across Flagler County. Customers frequently praise specific staff members like Jessica, Heather, Nathan Hawkins, and Eddie for making the entire process easy from start to finish. Booking service involves requesting a service through their website. The company handles everything from routine pickups to large yard waste removal after events like hurricanes.
+
+Residential · Commercial
+
+View profile: Waste Pro
+(386) 586-0800
+No. 6.
+Waste Pro
+Jacksonville, FL
+4.7
+(1,273 reviews)
+Waste Pro
+Gator Bins score 10.0/10
+
+Waste Pro provides both commercial and residential solid waste and recycling collection in Jacksonville. The service extends to accepting yard waste, as demonstrated by collections of tree branches and debris. Booking service involves submitting a request through their designated portal. Crews are consistently noted for being timely and thorough, ensuring no leftover trash dirties the neighborhood after completion.
+
+Residential · Commercial
+
+View profile: Waste Pro
+(904) 731-7288
+How Gator Bins Helps You Find the Right Local Provider
+Choosing a dumpster rental company involves more than comparing prices. Gator Bins brings business information, customer feedback, and practical rental guidance together to help you evaluate local companies based on your project requirements.
+
+Customer Ratings & Reviews
+Local Business Information
+Informed Rental Decisions
+Find Local Dumpster Rentals Across Florida
+Explore dumpster rental companies by location to find providers serving your community. Compare local options for home cleanouts, renovations, roofing projects, construction debris, yard waste, and commercial property needs.
+
+Jacksonville
+Miami
+Tampa
+Orlando
+Port St. Lucie
+St. Petersburg
+Westside
+Tallahassee
+Fort Lauderdale
+Hollywood
+Gainesville
+Miramar
+Dumpster Rental Guides & Planning Resources
+Prepare for your next project with practical guidance on container sizes, rental costs, weight limits, accepted materials, delivery access, permit considerations, and choosing a reliable local dumpster rental company.
+
+Our Selection Process
+Learn how to compare Florida dumpster rental companies on Gator Bins by service area, accepted materials, quote details, and customer reviews.
+Read →: Our Selection Process
+How to Choose the Right Dumpster Rental Size for Your Project
+Compare 10-, 15-, 20-, 30-, and 40-yard containers for your Florida project. Check debris volume, weight limits, and driveway space before you book.
+Read →: How to Choose the Right Dumpster Rental Size for Your Project
+Understanding Dumpster Rental Costs, Weight Limits, and Hidden Fees
+Compare Florida dumpster rental quotes. Find out what the base price covers, how weight charges work, and which fees to check before booking.
+Read →: Understanding Dumpster Rental Costs, Weight Limits, and Hidden Fees
+What Materials Can You Put in a Dumpster Rental?
+Find out what can go in a Florida dumpster rental, which materials may need a separate container, and what to confirm before you load.
+Read →: What Materials Can You Put in a Dumpster Rental?
+How to Book a Dumpster Rental and What to Expect from Delivery to Pickup
+Booking your first dumpster rental? Learn what to tell the company, what to check in your quote, and how delivery, loading, and pickup work.
+Read →: How to Book a Dumpster Rental and What to Expect from Delivery to Pickup
+How to Plan Dumpster Rental Delivery, Placement, and Site Access
+Plan a Florida dumpster rental delivery. Find a suitable drop spot, check truck clearance, and confirm access for pickup before you book.
+Read →: How to Plan Dumpster Rental Delivery, Placement, and Site Access
+How to Book a Dumpster Rental on Short Notice or With Special Requests
+Need a dumpster rental on short notice in Florida? Confirm the delivery window, container size, placement, and pickup before you book.
+Read →: How to Book a Dumpster Rental on Short Notice or With Special Requests
+How to Choose a Reliable Dumpster Rental Company That Keeps You Informed
+Compare Florida dumpster rental companies by checking reviews, asking how they handle delays, and getting delivery, pickup, and fees in writing.
+Read →: How to Choose a Reliable Dumpster Rental Company That Keeps You Informed
+How to Protect Your Property During Dumpster Rental Delivery and Pickup
+Protect your driveway and yard during a Florida dumpster rental. Learn what to ask about protective boards, truck access, and cleanup after pickup.
+Read →: How to Protect Your Property During Dumpster Rental Delivery and Pickup
+Choosing a Dumpster Rental for Renovations, Cleanouts, and Yard Projects
+Find the right dumpster rental for a Florida remodel, garage cleanout, or yard project. Compare what companies accept, weight limits, and pickup fees.
+Read →: Choosing a Dumpster Rental for Renovations, Cleanouts, and Yard Projects
+How to Sort Construction Debris, Yard Waste, and Recyclables Before a Dumpster Rental
+Sorting debris from a Florida project? Find out what can share a container and when to arrange a separate load for concrete, yard waste, or recyclables.
+Read →: How to Sort Construction Debris, Yard Waste, and Recyclables Before a Dumpster Rental
+Commercial Dumpster Rental for Businesses and Apartment Communities in Florida
+Compare recurring pickup and temporary containers for Florida businesses and apartment communities. Check access, recycling, and fees before signing.
+Read →: Commercial Dumpster Rental for Businesses and Apartment Communities in Florida
+How to Plan a Garage or Attic Cleanout With a Dumpster Rental
+Clearing a garage or attic in Florida? Check what you can load, choose a container that fits your driveway, and plan pickup before you book.
+Read →: How to Plan a Garage or Attic Cleanout With a Dumpster Rental
+Landscaping and Yard Waste Removal With a Dumpster Rental
+Planning a Florida yard cleanup? Find out what can go together, how to handle stumps and soil, and what to check in a rental quote.
+Read →: Landscaping and Yard Waste Removal With a Dumpster Rental
+Dumpster Rental Placement in Narrow Alleys and on Florida Streets
+Planning a drop-off in a narrow alley or on a Florida street? Check truck access, placement approval, pickup clearance, and fees before you book.
+Read →: Dumpster Rental Placement in Narrow Alleys and on Florida Streets
+Managing Construction and Demolition Waste With a Dumpster Rental
+Planning a Florida construction or demolition job? Check which debris can go together, compare weight limits and fees, and schedule jobsite pickups.
+Read →: Managing Construction and Demolition Waste With a Dumpster Rental
+How to Plan a Move-Out Cleanout With a Dumpster Rental
+Moving out in Florida? Find a local provider, check which furniture and boxes you can load, and schedule pickup before you hand over the keys.
+Read →: How to Plan a Move-Out Cleanout With a Dumpster Rental
+How to Dispose of Paint, Oil, and Metal During a Dumpster Rental
+Clearing out a garage or workshop in Florida? Learn what to ask about leftover paint, used motor oil, scrap metal, and separate disposal fees.
+Read →: How to Dispose of Paint, Oil, and Metal During a Dumpster Rental
+Dumpster Rental for Fire, Flood, and Emergency Cleanup in Florida
+Planning debris pickup after a fire or flood in Florida? Check what a rental company accepts, confirm truck access, and compare short-notice quotes.
+Read →: Dumpster Rental for Fire, Flood, and Emergency Cleanup in Florida
+Recycling and Disposal Options for Dumpster Rentals in Florida
+Find out what to separate before you load, how to compare recycling options, and what to ask about cardboard, scrap metal, and yard waste in Florida.
+Read →: Recycling and Disposal Options for Dumpster Rentals in Florida
+Dumpster Rental for Rural and Farm Properties in Florida
+Clearing a barn, shed, or rural property in Florida? Check which companies serve your address and compare container sizes, access needs, and fees.
+Read →: Dumpster Rental for Rural and Farm Properties in Florida
+Dumpster Rental for Large Events and Special Occasions
+Planning a large event in Florida? Compare container sizes, accepted materials, delivery windows, pickup times, and fees before you book.
+Read →: Dumpster Rental for Large Events and Special Occasions
+Frequently Asked Questions About Dumpster Rentals
+What size dumpster do I need for my project?
+The right container size depends on the volume and weight of your debris, the type of project, and the available placement space. Smaller containers may suit garage cleanouts and minor renovations, while larger containers may be more suitable for major cleanouts and construction projects. Confirm the appropriate size with your chosen dumpster rental company.
+
+How much does a dumpster rental cost in Florida?
+How long can I keep a rented dumpster?
+What materials can I put in a rented dumpster?
+Do I need a permit for a dumpster in Florida?
+Can I arrange same-day dumpster rentals?
+How can I avoid unexpected rental charges?
+Will a dumpster damage my driveway?
+How do I choose a reliable dumpster rental company?
+Does Gator Bins provide dumpster rentals directly?
+Browse Dumpster Rental Companies by Florida City
+Find local providers serving your city and surrounding communities. Explore available company information, customer reviews, and rental services to identify options that suit your location and project.
+
+Jacksonville
+Miami
+Tampa
+Orlando
+Port St. Lucie
+St. Petersburg
+Westside
+Tallahassee
+Fort Lauderdale
+Hollywood
+Gainesville
+Miramar
+Coral Springs
+West Palm Beach
+Lakeland
+Pompano Beach
+Brandon
+Clearwater
+Miami Gardens
+Spring Hill
+Palm Coast
+Riverview
+Deltona
+Plantation
+All 406 towns
+Dumpster Sizes & Capacity Guide
+Compare common container sizes to understand which options may suit your debris volume and available placement space. Container dimensions, weight allowances, and accepted materials vary by provider. Confirm these details before booking to reduce the risk of extra charges.
+
+10-Yard Dumpster
+10 cubic yards of capacity
+Suitable for smaller garage cleanouts, single-room renovations, and minor cleanup projects. Ask about dedicated containers if you need to dispose of concrete, dirt, or other heavy materials.
+15-Yard Dumpster
+15 cubic yards of capacity
+A practical option for home decluttering, smaller remodeling projects, flooring removal, and properties with limited placement space.
+20-Yard Dumpster
+20 cubic yards of capacity
+Consider this size for larger household cleanouts, home renovations, yard cleanup, and construction debris. Confirm the included disposal weight and material restrictions.
+30-Yard Dumpster
+30 cubic yards of capacity
+Designed for larger debris volumes from major renovations, extensive property cleanouts, roofing projects, and commercial cleanup work, subject to material and weight restrictions.
+40-Yard Dumpster
+40 cubic yards of capacity
+Consider this size for large construction projects, demolition debris, extensive property cleanouts, and commercial waste. Confirm site access, material suitability, and transport weight limits.
+Explore Our Dumpster Size and Rental Guides
+How Dumpster Rental Works: From Planning to Pickup
+Understand the rental process before booking. From choosing a local company to arranging delivery and final pickup, careful planning can help reduce delays, additional charges, and placement problems.
+
+1
+Find and Compare Local Providers
+Search for dumpster rental companies serving your Florida location. Compare available services, customer ratings, reviews, and business information.
+2
+Choose a Size and Confirm Your Quote
+Discuss your project, debris type, estimated waste volume, rental duration, and placement space. Confirm the total price, included weight allowance, and potential additional charges.
+3
+Prepare Your Site for Delivery
+Agree on a suitable placement area with the provider. Check vehicle access, overhead obstructions, surface stability, property protection, and any applicable local placement requirements.
+4
+Load Approved Materials and Arrange Pickup
+Load only materials accepted by your provider and follow the agreed weight and fill limits. Arrange pickup or a container swap according to your rental agreement and keep the collection area accessible.
+
+What Can You Put in a Rented Dumpster?
+Accepted materials depend on the container type, rental company, and disposal requirements. Check what you can load before arranging delivery to avoid rejected materials, additional charges, and collection problems.
+
+Commonly Accepted Materials
+Household junk and unwanted belongings
+Furniture and cardboard boxes
+Approved wood and lumber debris
+Drywall and renovation debris
+Flooring and carpet materials
+Approved construction packaging
+General-debris containers may accept these materials. Confirm your provider's specific acceptance policy before loading.
+Materials Requiring Special Approval
+Concrete, brick, and asphalt
+Dirt, soil, and rock
+Roofing shingles
+Branches and organic yard waste
+Mattresses and bulky furniture
+Appliances and metal items
+These materials may require a dedicated container, separate loading, specific weight restrictions, or additional disposal arrangements. Ask your provider before booking.
+Hazardous and Restricted Materials
+Liquid paint and solvents
+Motor oil and fuels
+Car batteries
+Propane tanks
+Asbestos-containing materials
+Toxic or hazardous chemical waste
+Do not place hazardous materials in a standard container. Confirm appropriate disposal arrangements with your local waste authority or a qualified specialist.
+What Determines the Cost of a Dumpster Rental in Florida?
+Rental prices depend on more than container size. Understanding the factors that affect your total cost can help you compare quotes, identify potential additional charges, and choose rental terms that suit your project.
+
+Container Size
+Volume and capacity
+Container size influences the rental price. Compare available sizes against the expected volume and type of debris rather than choosing a container based on price alone.
+Rental Duration
+Included days and extensions
+Companies offer different rental periods. Confirm how long you can keep the container and whether additional daily charges apply if your project takes longer.
+Debris Type and Weight
+Disposal requirements
+Heavy materials such as concrete, dirt, and roofing debris may have different disposal conditions and weight allowances. Exceeding the included weight may result in additional charges.
+Delivery Location and Access
+Distance and placement
+Your location, delivery distance, available placement space, and site accessibility can affect rental costs. Blocked access or unsuitable placement conditions may also lead to additional charges.
+Disposal Charges and Additional Fees
+Understand the complete quote
+Confirm whether the quoted price includes delivery, pickup, disposal, taxes, and fuel charges. Ask about overweight fees, restricted materials, extra rental days, and failed collection charges.
+Placement and Permit Requirements
+Local considerations
+Street or public right-of-way placement may require local approval. Check whether any applicable permit charges or property restrictions affect your planned rental arrangements.
+Explore Dumpster Rental Costs and Pricing Guides
+Recommended Dumpster Sizes by Project Type
+Start with the type of project you are planning and explore suitable container options. These suggestions are starting points, not fixed requirements. The final size depends on debris volume, material weight, site access, and your provider's rental conditions.
+
+Garage or Attic Cleanout
+10–15 cubic yards
+Consider a smaller container for unwanted household belongings, boxes, and storage-area clutter. Larger cleanouts may require additional capacity.
+Kitchen or Bathroom Renovation
+10–20 cubic yards
+Choose a container based on the amount of cabinetry, flooring, drywall, fixtures, and other approved renovation debris.
+Whole-Home Renovation
+20–30 cubic yards
+Consider larger containers for multiple-room renovations and substantial debris volumes. Confirm material weight and whether container swaps may be necessary.
+Roof Replacement and Tear-Off
+Confirm size and shingle weight limits
+Roofing debris can be heavy. Ask about containers approved for shingles, permitted loading levels, and weight allowances before selecting a size.
+Construction and Demolition
+20–40 cubic yards for suitable debris
+Compare container options for construction lumber, drywall, packaging, and approved demolition materials. Concrete, brick, and other heavy debris may require smaller dedicated containers.
+Estate or Moving Cleanout
+10–30 cubic yards
+Match container capacity to the volume of unwanted furniture, boxes, and household belongings. Smaller estates and extensive property cleanouts may require different sizes.
+Landscaping and Yard Cleanup
+10–20 cubic yards
+Consider smaller or medium-sized containers for branches, shrubs, and approved yard debris. Confirm whether organic waste, soil, and heavy landscaping materials must be separated.
+Commercial Property Cleanout
+20–40 cubic yards for larger projects
+Compare larger container options for office clearouts, retail renovations, and substantial commercial waste. Ask about collection schedules, loading restrictions, and container swaps.
+Browse Dumpster Rentals by Service Type
+Roll-Off Dumpster Rental in Florida
+Residential Dumpster Rental in Florida
+Construction Dumpster Rental in Florida
+Yard Waste Dumpster Rental in Florida
+Commercial Dumpster Rental in Florida
+Roofing Dumpster Rental in Florida
+Concrete & Heavy Debris Dumpster Rental in Florida
+Junk Removal Services in Florida
+Waste Management Services in Florida
+Recycling Centers & Services in Florida
+Garbage Collection Services in Florida
+Find the Right Dumpster Rental Company for Your Florida Project
+
+Compare local dumpster rental companies, explore customer reviews, and contact providers directly. Discuss container sizes, rental costs, weight limits, and delivery schedules before booking. Start your search with Gator Bins and choose a provider that fits your project."
+
+
+
+**Target URLs:**
+https://gatorbins.com/
+https://gatorbins.com/about
+https://gatorbins.com/contact
+https://gatorbins.com/privacy
+https://gatorbins.com/terms
+https://gatorbins.com/service
+https://gatorbins.com/sizes
+https://gatorbins.com/guides
+https://gatorbins.com/claim
+https://gatorbins.com/how-we-make-money
+https://gatorbins.com/get-featured
+
+
+**Brand Phone Number (Optional):**
+[Insert verified brand phone number]
+
+**Original Logo URL/File (Optional):**
+https://photos.gatorbins.com/media_8926051f-b1de-43e1-92c5-bfda68e73289/logo/eae41ea65acaf5c3c24c96ab301d02e6/gator-bins-dumpster-logo-phone.avif
+
+**Additional Information (Optional):**
+[Insert additional brand information]
+
+## FINAL OBJECTIVE
+
+Build a polished, fast-loading, SEO-friendly and authentic branded informational website that introduces the directory, explains its value and directs visitors to the official website for current business listings and relevant resources.
+
+Create unique, evergreen content rather than a duplicate directory website. Complete in one generation where possible and minimise credit usage without compromising essential quality, accuracy or functionality.
